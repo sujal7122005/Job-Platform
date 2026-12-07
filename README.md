@@ -130,7 +130,7 @@ npm test
 
 ## API Endpoint Documentation
 
-Base URL: `http://localhost:5000/api/v1`
+Base URL: `https://job-platform-xrgo.onrender.com/api/v1`
 
 On `POST /auth/register` and `POST /auth/login`, the server automatically sets an **`HttpOnly` cookie named `token`** in the browser (and Postman cookie jar), so browser requests with `credentials: 'include'` do not need to pass an `Authorization` header manually. Non-browser API clients may also pass `Authorization: Bearer <your_jwt_token>` as a fallback.
 
